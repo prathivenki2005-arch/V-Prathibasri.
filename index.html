@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prathibasri - Portfolio</title>
+  <style>
+    html {
+      scroll-behavior: "smooth"
+    }
+    body {
+      margin: 0;
+      font-family: "Bazooka"
+      background: #E6E6FA; /* lavender background */
+      color: #333;
+      line height: 1.6;
+    }
+
+    /* Navigation */
+    nav {
+      text-align: center;
+      background: #6a0dad;
+      padding: 1rem;
+      position: smooth;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin: 0 20px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: #d8b4fe;
+    }
+
+    /* cover Section */
+    section {
+      min-height: 50vh; /* full screen height */
+      padding: 6rem 2rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #6a0dad;
+      margin-bottom: 1rem;
+    }
+
+    /* About with photo */
+    .about-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 800px;
+    }
+    .about-container img {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .about-container p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+      margin-top: 1.5rem;
+      width: 100%;
+      max-width: 800px;
+    }
+    .grid div {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .grid div:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Certificates */
+    ul.certificates {
+      list-style: none;
+      padding: 0;
+      max-width: 600px;
+      width: 100%;
+    }
+    ul.certificates li {
+      background: white;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 8px;
+      font-weight: 500;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    /* Contact */
+    .contact-info {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      max-width: 600px;
+    }
+    .contact-info p {
+      margin: 8px 0;
+    }
+    .contact-info strong {
+      color: #6a0dad;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #6a0dad;
+      color: white;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#hobbies">Hobbies</a></li>
+      <li><a href="#extracurricular">Extracurricular</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+    <a href="https://imgbb.com/"><img src="https://i.ibb.co/xKH97Ddr/images-28.jpg" alt="images-28" border="0"></a>
+      <p>
+        Hi, I'm <b>Prathiba Sri</b>, a 2nd-year BCA student at Arcot Mahalakshmi Women's College.  
+        *I'm passionate about coding and excited to explore the world of <b>data science</b>.  
+        When I'm not studying, I love to express my creativity through <b>drawing mehndi</b>.  
+        I'm looking forward to learning more about data science and its applications, and I'm eager to connect with like-minded individuals who share my interests.  
+      </p>
+    </div>
+  </section>
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div>🐍 Python</div>
+      <div>💻 C++</div>
+      <div>🌐 HTML</div>
+    </div>
+  </section>
+  <!-- Certificates -->
+  <section id="certificates">
+    <h2>Certificates</h2>
+    <ul class="certificates">
+      <li>📜 Edunet Web Development</li>
+      <li>💻 Field Technician – Computing & Peripherals</li>
+      <li>⌨️ Junior English Typewriting</li>
+    </ul>
+  </section>
+
+  <!-- Hobbies -->
+  <section id="hobbies">
+    <h2>Hobbies</h2>
+    <div class="grid">
+      <div>🍳 Cooking</div>
+      <div>🎨 Drawing Mehandi</div>
+      <div>😴 Sleeping</div>
+    </div>
+  </section>
+
+  <!-- Extracurricular -->
+  <section id="extracurricular">
+    <h2>Extracurricular</h2>
+    <div class="grid">
+      <div>🖌️ Mehandi Artist</div>
+      <div>💄 Beautician</div>
+      <div>💃 Dance</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p><strong>👤 Name:</strong> Prathibasri</p>
+      <p><strong>📞 Phone:</strong> +91 98765 43210</p>
+      <p><strong>📧 Email:</strong> prathi2005@example.com</p>
+      <p><strong>📍 Address:</strong> Arcot, Tamil Nadu, India</p>
+      <p><strong>📝 Description:</strong> Feel free to reach out to me for collaborations, coding discussions, or project opportunities. I'm always excited to learn and connect!</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Prathibasri | All Rights Reserved
+  </footer>
+
+</body>
+</html>
